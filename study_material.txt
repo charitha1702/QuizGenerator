@@ -1,0 +1,5 @@
+Java is a popular programming language.
+Java supports object oriented programming (OOP).
+Inheritance is an important feature of Java.
+Encapsulation provides data hiding.
+Polymorphism allows multiple forms of behavior.
